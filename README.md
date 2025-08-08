@@ -1,4 +1,4 @@
-![Banner](https://capsule-render.vercel.app/api?type=blur&height=300&color=gradient&text=Henil&textBg=false&fontColor=000&fontAlign=50&animation=scaleIn&section=header)
+![Banner](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&text=Henil&textBg=false&fontColor=000&fontAlign=50&animation=scaleIn&section=header)
 
 👋 Welcome to My GitHub Profile!
 Hi, I'm Henil, a passionate developer and tech enthusiast dedicated to building innovative solutions and contributing to the open-source community. I enjoy tackling challenging problems, learning new technologies, and collaborating with others to create impactful projects.
